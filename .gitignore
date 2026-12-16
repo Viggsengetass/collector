@@ -1,0 +1,43 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+credentials.*
+secrets/
+**/secrets/
+.npmrc
+.pypirc
+.netrc
+
+# Internal documents and local evidence (publish only sanitized, approved artifacts)
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.zip
+*.log
+private/
+**/private/
+local/
+**/local/
+
+# OS / IDE / build artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+dist/
+build/
+target/
+coverage/
+__pycache__/
+.venv/
+.pytest_cache/

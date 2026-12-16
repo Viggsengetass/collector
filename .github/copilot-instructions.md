@@ -1,0 +1,3 @@
+# Collector — instructions GitHub Copilot
+
+Appliquer les règles de [AGENTS.md](../AGENTS.md) et de [CONTRIBUTING.md](../CONTRIBUTING.md). Avant un changement, demander la tâche COL-xx validée, les dépendances et la branche ; ne pas lire dans des documents privés non fournis. Le dépôt, ses branches, PR, issues et logs sont publics. Pas de données personnelles, secrets, PDF officiels, URLs privées ni d'exports du pilotage. N'utiliser que des scénarios fictifs. Respecter les limites de budget (0 € additionnel), ne pas choisir une technologie ou démarrer un POC avant autorisation. Proposer des tests reproductibles, fournir des preuves réelles, ne pas inventer d'exécution. Ne pas pousser sur main ; demander une revue non-auteur.
