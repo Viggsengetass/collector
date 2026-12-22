@@ -8,7 +8,7 @@ Le dépôt est PUBLIC. Ne jamais récupérer ou publier de PDF officiels, liens 
 
 ## Orchestration du projet
 
-Le fil de pilotage collectif est désigné par l'équipe. Pour chaque mission d'une session Codex principale, créer réellement au moins un sous-agent pour un lot utile lorsque le client le permet. Attribuer à chaque sous-agent un périmètre, un livrable, un identifiant de modèle et un effort de raisonnement explicites. Appliquer le couple modèle/effort du mandat ; utiliser Sol pour le travail courant et Astra pour l'arbitrage risqué si disponibles. Un seul niveau de délégation. Respecter les dépendances et éviter les modifications concurrentes. Le principal vérifie la base, les critères et les contrôles, intègre les résultats et transmet au fil de pilotage les preuves et le verdict. Si la délégation est indisponible, signaler la limite.
+Le fil de pilotage collectif est désigné par l'équipe. Pour chaque mission d'une session principale de développement, créer réellement au moins un sous-agent pour un lot utile lorsque le client le permet. Attribuer à chaque sous-agent un périmètre, un livrable, un identifiant de modèle et un effort de raisonnement explicites. Appliquer le couple modèle/effort du mandat ; utiliser Sol pour le travail courant et Astra pour l'arbitrage risqué si disponibles. Un seul niveau de délégation. Respecter les dépendances et éviter les modifications concurrentes. Le principal vérifie la base, les critères et les contrôles, intègre les résultats et transmet au fil de pilotage les preuves et le verdict. Si la délégation est indisponible, signaler la limite.
 
 ## Collaboration
 
